@@ -1,0 +1,44 @@
+root = true
+
+### GENERAL ###
+[*]
+charset = utf-8
+end_of_line = lf
+indent_size = 4
+indent_style = space
+trim_trailing_whitespace = true
+insert_final_newline = true
+
+### GIT ###
+[.git*]
+insert_final_newline = false
+
+### TEXT ###
+[*.{md,txt}]
+indent_size = 2
+trim_trailing_whitespace = false
+
+### XML ###
+[*.xml]
+indent_size = 2
+insert_final_newline = false
+
+### HTML ###
+[*.htm*]
+insert_final_newline = false
+quote_type = double
+
+### CSS ###
+[*.css]
+indent_size = 2
+insert_final_newline = false
+
+### JS ###
+[*.{js,jsx,mjs,cjs,json}]
+indent_size = 2
+quote_type = single
+
+### TS ###
+[*.{ts,tsx}]
+indent_size = 2
+quote_type = single

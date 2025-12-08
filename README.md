@@ -12,6 +12,8 @@ This repository provides a minimal boilerplate for creating a simple graphical a
 
 ## SETUP
 ```bash
+python -m venv .venv
+.venv\Scripts\activate.bat
 pip install --upgrade pip
 pip install -r requirements.txt
 ```
